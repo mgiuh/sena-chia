@@ -3,7 +3,7 @@
 opencode.json
 
 # Entornos virtuales de Python
-.venv/
+.venv*/
 venv/
 env/
 ENV/
@@ -29,6 +29,11 @@ __pycache__/
 *.xlsx
 *.ppt
 *.pptx
+
+# Permitir PDFs y documentos Word dentro de evidencias_actuales
+!evidencias_actuales/**/*.pdf
+!evidencias_actuales/**/*.doc
+!evidencias_actuales/**/*.docx
 
 # Archivos comprimidos
 *.zip
