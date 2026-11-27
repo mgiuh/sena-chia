@@ -1,0 +1,51 @@
+# OpenCode local config
+.opencode/
+opencode.json
+
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Archivos de video
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Archivos de documentos y hojas de cálculo
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+
+# Archivos comprimidos
+*.zip
+*.tar
+*.gz
+*.tgz
+*.rar
+*.7z
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y temporales
+*.log
+*.tmp
+*.swp
+*.swo
+*~
