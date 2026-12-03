@@ -30,10 +30,13 @@ __pycache__/
 *.ppt
 *.pptx
 
-# Permitir PDFs y documentos Word dentro de evidencias_actuales
-!evidencias_actuales/**/*.pdf
-!evidencias_actuales/**/*.doc
-!evidencias_actuales/**/*.docx
+# Permitir PDFs y documentos Word dentro de documentos/ y evidencias/
+!documentos/**/*.pdf
+!documentos/**/*.doc
+!documentos/**/*.docx
+!evidencias/**/*.pdf
+!evidencias/**/*.doc
+!evidencias/**/*.docx
 
 # Archivos comprimidos
 *.zip
